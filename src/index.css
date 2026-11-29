@@ -921,3 +921,18 @@ button { cursor: pointer; border: none; font-family: inherit; }
   .dash-table { min-width: 460px; }
   .bakery-hours { flex-wrap: wrap; row-gap: 20px; }
 }
+
+/* ===== TOUCH TARGETS ===== */
+/* Standalone tappable links at least 44px tall on touch screens, desktop
+   (pointer: fine) look unchanged. */
+@media (pointer: coarse) {
+  .history-code,
+  .service-link,
+  .nav-links a,
+  .footer-links a,
+  .hero-text-link {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+  }
+}
