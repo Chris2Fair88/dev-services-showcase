@@ -10,7 +10,7 @@ export default function Hero() {
       <div className="container">
         <div className="hero-badge">Open to Full-Time Roles & Freelance Projects</div>
         <h1>
-          I Build Websites &<br />
+          I Build Websites {'& '}
           <span>Web Apps That Work.</span>
         </h1>
         <p className="hero-sub">

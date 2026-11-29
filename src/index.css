@@ -148,6 +148,7 @@ button { cursor: pointer; border: none; font-family: inherit; }
   line-height: 1.13;
   margin-bottom: 22px;
   letter-spacing: -0.025em;
+  text-wrap: balance;
 }
 .hero h1 span { color: var(--primary); }
 .hero-sub {
