@@ -1,4 +1,4 @@
-import { useNavigate, useLocation } from 'react-router-dom'
+import { Link, useNavigate, useLocation } from 'react-router-dom'
 import { scrollOrNavigate } from '../utils/sectionLink'
 
 export default function Hero() {
@@ -8,7 +8,7 @@ export default function Hero() {
   return (
     <section className="hero">
       <div className="container">
-        <div className="hero-badge">Open to Full-Time Roles & Freelance Projects</div>
+        <div className="hero-badge">Web developer in Jacksonville, FL. Working with clients remotely too.</div>
         <h1>
           I Build Websites {'& '}
           <span>Web Apps That Work.</span>
@@ -22,9 +22,9 @@ export default function Hero() {
           <a href="#work" className="btn btn-primary" onClick={scrollOrNavigate(navigate, location, 'work')}>
             See My Work
           </a>
-          <a href="#contact" className="btn btn-outline" onClick={scrollOrNavigate(navigate, location, 'contact')}>
+          <Link to="/services/" className="btn btn-outline">
             Hire Me for a Project
-          </a>
+          </Link>
           <a
             href="https://www.linkedin.com/in/chris-fairbanks-20a103345"
             target="_blank"

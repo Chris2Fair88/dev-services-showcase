@@ -1,8 +1,8 @@
 import { useEffect } from 'react'
 import { useLocation } from 'react-router-dom'
 import Hero from '../components/Hero'
-import Work from '../components/Work'
-import ServicesBridge from '../components/ServicesBridge'
+import BuildForYou from '../components/BuildForYou'
+import WorkExamples from '../components/WorkExamples'
 import About from '../components/About'
 import ContactCTA from '../components/ContactCTA'
 import { useRouteHead } from '../lib/useRouteHead.js'
@@ -25,8 +25,8 @@ export default function Home() {
   return (
     <>
       <Hero />
-      <Work />
-      <ServicesBridge />
+      <BuildForYou />
+      <WorkExamples />
       <About />
       <ContactCTA />
     </>
