@@ -4,6 +4,7 @@ import Nav from './components/Nav'
 import Footer from './components/Footer'
 import Home from './pages/Home'
 import ServicesPage from './pages/ServicesPage'
+import RecruitersPage from './pages/RecruitersPage'
 
 function ScrollToTop() {
   const location = useLocation()
@@ -24,6 +25,8 @@ export default function App() {
         <Route path="/" element={<Home />} />
         <Route path="/services/" element={<ServicesPage />} />
         <Route path="/services" element={<Navigate to="/services/" replace />} />
+        <Route path="/recruiters/" element={<RecruitersPage />} />
+        <Route path="/recruiters" element={<Navigate to="/recruiters/" replace />} />
       </Routes>
       <Footer />
     </>

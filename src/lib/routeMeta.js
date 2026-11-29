@@ -11,18 +11,26 @@ export const routes = [
   {
     path: '',
     routerPath: '/',
-    title: 'Chris Fairbanks | Full Stack Developer',
-    description: "Full-stack developer open to full-time roles and freelance projects. Websites, web apps and AI integrations built with React, Node.js and MCP.",
-    ogTitle: 'Chris Fairbanks | Full Stack Developer & Web Development Services',
-    ogDescription: "Full-stack developer open to full-time roles and freelance projects. Websites, web apps and AI integrations built with React, Node.js and MCP.",
+    title: 'Web Developer in Jacksonville, FL | Chris Fairbanks',
+    description: "Websites, web apps and chatbots for small businesses in Jacksonville, FL, and for clients anywhere. Clear plans and fixed prices.",
+    ogTitle: 'Web Developer in Jacksonville, FL | Chris Fairbanks',
+    ogDescription: "Websites, web apps and chatbots for small businesses in Jacksonville, FL, and for clients anywhere. Clear plans and fixed prices.",
   },
   {
     path: 'services/',
     routerPath: '/services/',
-    title: 'Services | Chris Fairbanks',
-    description: 'Simple pricing for websites and web apps. Pick the tier that fits your project and budget.',
-    ogTitle: 'Services | Chris Fairbanks',
-    ogDescription: 'Simple pricing for websites and web apps. Pick the tier that fits your project and budget.',
+    title: 'Website Packages and Prices | Chris Fairbanks',
+    description: "Fixed-price packages for websites, web apps and chatbots, from $125. See what's included and how it works.",
+    ogTitle: 'Website Packages and Prices | Chris Fairbanks',
+    ogDescription: "Fixed-price packages for websites, web apps and chatbots, from $125. See what's included and how it works.",
+  },
+  {
+    path: 'recruiters/',
+    routerPath: '/recruiters/',
+    title: 'For Recruiters | Chris Fairbanks, Full Stack Developer',
+    description: 'Full-stack developer open to full-time roles and freelance projects. Projects, skills and a working MCP integration.',
+    ogTitle: 'For Recruiters | Chris Fairbanks, Full Stack Developer',
+    ogDescription: 'Full-stack developer open to full-time roles and freelance projects. Projects, skills and a working MCP integration.',
   },
 ]
 
@@ -52,6 +60,11 @@ export function buildJsonLd() {
     name: 'Chris Fairbanks',
     url: SITE_URL,
     jobTitle: 'Full Stack Developer',
+    address: {
+      '@type': 'PostalAddress',
+      addressLocality: 'Jacksonville',
+      addressRegion: 'FL',
+    },
     sameAs: [
       'https://www.linkedin.com/in/chris-fairbanks-20a103345',
       'https://github.com/Chris2Fair88',

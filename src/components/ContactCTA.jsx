@@ -1,3 +1,5 @@
+import HiringCard from './HiringCard'
+
 export default function ContactCTA() {
   return (
     <section className="contact-cta" id="contact">
@@ -10,31 +12,7 @@ export default function ContactCTA() {
           </p>
         </div>
         <div className="cta-paths">
-          <div className="cta-path">
-            <h3>Hiring for a role</h3>
-            <p>Full-time or contract opportunities, let's connect.</p>
-            <div className="cta-buttons">
-              <a
-                href="https://www.linkedin.com/in/chris-fairbanks-20a103345"
-                target="_blank"
-                rel="noreferrer"
-                className="cta-btn cta-linkedin"
-              >
-                LinkedIn
-              </a>
-              <a
-                href="https://github.com/Chris2Fair88"
-                target="_blank"
-                rel="noreferrer"
-                className="cta-btn cta-github"
-              >
-                GitHub
-              </a>
-              <a href="mailto:Chris2Fair88@gmail.com" className="cta-btn cta-email">
-                Email Me
-              </a>
-            </div>
-          </div>
+          <HiringCard />
           <div className="cta-path">
             <h3>Have a project</h3>
             <p>Freelance work, start with a Fiverr order or a direct message.</p>

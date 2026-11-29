@@ -1,6 +1,5 @@
 import chrisPhoto from '../assets/chris-fairbanks.jpg'
-
-const skills = ['JavaScript', 'React', 'Node.js', 'Express', 'MongoDB', 'HTML', 'CSS', 'Git']
+import AboutSkillsStatus from './AboutSkillsStatus'
 
 export default function About() {
   return (
@@ -23,20 +22,7 @@ export default function About() {
               clean scope, and a real deadline, whether that's a new role or a new client.
             </p>
           </div>
-          <div className="about-details">
-            <div className="about-skills">
-              <h3>Skills</h3>
-              <div className="about-skills-list">
-                {skills.map(s => (
-                  <span key={s} className="about-skill-item">{s}</span>
-                ))}
-              </div>
-            </div>
-            <div className="about-status">
-              <h3>Status</h3>
-              <p>TripleTen bootcamp graduate, 2025. Open to full-time roles and freelance work.</p>
-            </div>
-          </div>
+          <AboutSkillsStatus />
         </div>
       </div>
     </section>
