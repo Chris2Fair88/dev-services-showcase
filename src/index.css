@@ -606,7 +606,7 @@ button { cursor: pointer; border: none; font-family: inherit; }
 .dash-stat-change { font-size: 0.69rem; font-weight: 600; }
 .change-up { color: #10B981; }
 .change-down { color: #F59E0B; }
-.dash-table-card { background: white; border-radius: 10px; border: 1px solid #E2E8F0; overflow: hidden; }
+.dash-table-card { background: white; border-radius: 10px; border: 1px solid #E2E8F0; overflow-x: auto; overflow-y: hidden; }
 .dash-table-header {
   padding: 14px 18px;
   border-bottom: 1px solid #E2E8F0;
@@ -917,4 +917,7 @@ button { cursor: pointer; border: none; font-family: inherit; }
   .footer-inner { flex-direction: column; gap: 20px; text-align: center; }
   .fitness-classes-grid { grid-template-columns: repeat(2, 1fr); }
   .dash-stats-grid { grid-template-columns: repeat(2, 1fr); }
+  .dash-sidebar { display: none; }
+  .dash-table { min-width: 460px; }
+  .bakery-hours { flex-wrap: wrap; row-gap: 20px; }
 }
