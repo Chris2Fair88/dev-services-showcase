@@ -7,6 +7,7 @@ import About from '../components/About'
 import ContactCTA from '../components/ContactCTA'
 import { useRouteHead } from '../lib/useRouteHead.js'
 import { routes } from '../lib/routeMeta.js'
+import { prefersReducedMotion } from '../utils/sectionLink'
 
 export default function Home() {
   const location = useLocation()
@@ -16,7 +17,7 @@ export default function Home() {
     const id = location.state?.scrollTo
     if (id) {
       requestAnimationFrame(() => {
-        document.getElementById(id)?.scrollIntoView({ behavior: 'smooth' })
+        document.getElementById(id)?.scrollIntoView({ behavior: prefersReducedMotion() ? 'auto' : 'smooth' })
       })
     }
   }, [location.state])

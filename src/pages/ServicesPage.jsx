@@ -7,6 +7,7 @@ import Process from '../components/Process'
 import ServicesCTA from '../components/ServicesCTA'
 import { useRouteHead } from '../lib/useRouteHead.js'
 import { routes } from '../lib/routeMeta.js'
+import { prefersReducedMotion } from '../utils/sectionLink'
 
 export default function ServicesPage() {
   const location = useLocation()
@@ -16,7 +17,7 @@ export default function ServicesPage() {
     const id = location.state?.scrollTo
     if (id) {
       requestAnimationFrame(() => {
-        document.getElementById(id)?.scrollIntoView({ behavior: 'smooth' })
+        document.getElementById(id)?.scrollIntoView({ behavior: prefersReducedMotion() ? 'auto' : 'smooth' })
       })
     }
   }, [location.state])
