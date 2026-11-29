@@ -1,7 +1,7 @@
 const steps = [
   { num: '01', title: 'Discovery', desc: 'I collect your goals, audience, features, constraints, and timeline before writing a single line of code.' },
   { num: '02', title: 'Scope', desc: 'We agree on deliverables, service tier, revisions, and deployment before work begins.' },
-  { num: '03', title: 'Architecture', desc: 'I plan the frontend, backend, data, APIs, and deployment path before building.' },
+  { num: '03', title: 'Architecture', desc: 'I plan how the pieces fit together (what you see, where your information is stored, and how it goes live) before building.' },
   { num: '04', title: 'Build', desc: 'I scaffold and implement the approved scope using clean, maintainable code.' },
   { num: '05', title: 'Review', desc: 'I test functionality, responsive behavior, accessibility basics, and deployment readiness.' },
   { num: '06', title: 'Documentation', desc: 'Setup, usage, deployment, and handoff notes delivered alongside the project.' },

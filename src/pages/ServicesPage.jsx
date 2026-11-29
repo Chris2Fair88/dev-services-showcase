@@ -4,6 +4,7 @@ import Services from '../components/Services'
 import ServiceExamples from '../components/ServiceExamples'
 import AIServices from '../components/AIServices'
 import Process from '../components/Process'
+import ServicesFaq from '../components/ServicesFaq'
 import ServicesCTA from '../components/ServicesCTA'
 import { useRouteHead } from '../lib/useRouteHead.js'
 import { routes } from '../lib/routeMeta.js'
@@ -28,6 +29,7 @@ export default function ServicesPage() {
       <ServiceExamples />
       <AIServices />
       <Process />
+      <ServicesFaq />
       <ServicesCTA />
     </>
   )
