@@ -1,3 +1,5 @@
+import { getOffer, foundingLine, FOUNDING_BANNER_TEXT } from '../data/offers'
+
 const CHATBOT_DEMO_URL = 'https://chris2fair88.github.io/dev-services-showcase/chatbot-demo.html'
 const TEMPO_URL = 'https://chris2fair88.github.io/tempo/'
 
@@ -5,43 +7,21 @@ const tiers = [
   {
     badge: 'Basic',
     badgeClass: 'badge-basic',
-    price: '$65',
-    name: 'Simple FAQ Bot',
+    offer: getOffer('simple-faq-bot'),
     desc: 'A focused FAQ bot for a single platform, with a basic greeting and fallback response.',
-    features: [
-      'Up to 10 FAQ Q&A pairs',
-      'Single platform',
-      'Basic greeting flow',
-      'Fallback response handling',
-    ],
   },
   {
     badge: 'Standard',
     badgeClass: 'badge-standard',
-    price: '$200',
-    name: 'Business FAQ + Lead Capture Bot',
+    offer: getOffer('faq-bot-leads'),
     desc: 'A branded bot that answers FAQs and captures leads with a basic conversation flow.',
     featured: true,
-    features: [
-      'Up to 25 FAQ pairs',
-      'Lead capture form',
-      'Branded widget',
-      'Basic conversation flow',
-    ],
   },
   {
     badge: 'Premium',
     badgeClass: 'badge-premium',
-    price: '$425',
-    name: 'AI-Powered Smart Chatbot',
+    offer: getOffer('ai-smart-chatbot'),
     desc: 'AI-generated responses drawn from an unlimited FAQ knowledge base, with lead capture routed straight into your CRM.',
-    features: [
-      'AI-generated responses',
-      'Unlimited FAQ knowledge base',
-      'Lead capture with CRM routing',
-      'Branded widget',
-      'Multi-language support',
-    ],
   },
 ]
 
@@ -57,17 +37,21 @@ export default function AIServices() {
             want an always-on first line of response.
           </p>
         </div>
+        <p className="founding-banner">{FOUNDING_BANNER_TEXT}</p>
         <div className="services-grid">
           {tiers.map(t => (
             <div key={t.badge} className={`service-card${t.featured ? ' featured' : ''}`}>
               <span className={`service-badge ${t.badgeClass}`}>{t.badge}</span>
               <div className="service-price">
-                {t.price} <span>/ project</span>
+                {t.offer.listPrice} <span>/ project</span>
               </div>
-              <div className="service-name">{t.name}</div>
+              {foundingLine(t.offer) && (
+                <div className="founding-rate">{foundingLine(t.offer)}</div>
+              )}
+              <div className="service-name">{t.offer.name}</div>
               <p className="service-desc">{t.desc}</p>
               <ul className="service-features">
-                {t.features.map(f => <li key={f}>{f}</li>)}
+                {t.offer.features.map(f => <li key={f}>{f}</li>)}
               </ul>
             </div>
           ))}

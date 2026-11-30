@@ -334,6 +334,7 @@ button { cursor: pointer; border: none; font-family: inherit; }
   margin-bottom: 6px;
 }
 .service-price span { font-size: 1rem; color: var(--text-light); font-weight: 500; }
+.founding-rate { font-size: 0.82rem; font-weight: 600; color: var(--primary-dark); margin-bottom: 14px; }
 .service-name { font-size: 1.05rem; font-weight: 700; color: var(--dark); margin-bottom: 8px; }
 .service-desc { font-size: 0.88rem; color: var(--text-light); margin-bottom: 24px; line-height: 1.65; }
 .service-stack { display: block; margin-top: 8px; font-weight: 600; color: var(--mid); }
@@ -359,6 +360,18 @@ button { cursor: pointer; border: none; font-family: inherit; }
   transition: gap 0.2s;
 }
 .service-link:hover { gap: 10px; }
+
+.founding-banner {
+  background: #FFFBEB;
+  border: 1px solid #FDE68A;
+  color: #92400E;
+  border-radius: var(--radius);
+  padding: 14px 20px;
+  font-size: 0.88rem;
+  font-weight: 600;
+  margin-bottom: 32px;
+  text-align: center;
+}
 
 /* ===== AI SERVICES ===== */
 .ai-services { padding: 100px 0; background: white; }
@@ -842,7 +855,7 @@ button { cursor: pointer; border: none; font-family: inherit; }
 /* ===== BUILD FOR YOU ===== */
 .build-for-you { padding: 100px 0; background: var(--light); }
 .build-header { margin-bottom: 56px; }
-.build-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; }
+.build-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
 .build-card {
   background: white;
   border-radius: var(--radius);

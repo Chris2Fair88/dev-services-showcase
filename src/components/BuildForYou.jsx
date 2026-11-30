@@ -3,23 +3,45 @@ import { Link } from 'react-router-dom'
 const cards = [
   {
     name: 'One-Page Website',
-    price: 'from $125',
+    price: '$350',
     desc: 'One focused page that tells customers who you are, what you offer and how to reach you.',
+    linkText: "See what's included",
+    linkTo: '/services/',
   },
   {
     name: 'Business Website',
-    price: 'from $300',
+    price: 'from $750',
     desc: 'A multi-section website that presents your business, services and contact options, and looks good on phones and computers.',
+    linkText: "See what's included",
+    linkTo: '/services/',
   },
   {
     name: 'Custom Web App',
-    price: 'from $700',
+    price: 'from $2,000',
     desc: 'An online tool for storing and managing your business information, built around how your business works.',
+    linkText: "See what's included",
+    linkTo: '/services/',
   },
   {
     name: 'Website Chatbot',
-    price: 'from $65',
+    price: 'from $250',
     desc: "A chatbot that answers your customers' common questions, any time of day.",
+    linkText: "See what's included",
+    linkTo: '/services/',
+  },
+  {
+    name: 'SEO Audit',
+    price: '$349',
+    desc: 'Find out what is holding your site back in search, with a written, prioritized fix list.',
+    linkText: 'See SEO services',
+    linkTo: '/seo/',
+  },
+  {
+    name: 'Custom AI Integration',
+    price: 'from $1,500',
+    desc: 'An AI assistant connected to your own data or tools, scoped after a short call.',
+    linkText: 'See AI services',
+    linkTo: '/ai/',
   },
 ]
 
@@ -36,7 +58,7 @@ export default function BuildForYou() {
               <div className="build-card-name">{c.name}</div>
               <div className="build-card-price">{c.price}</div>
               <p className="build-card-desc">{c.desc}</p>
-              <Link to="/services/" className="service-link">See what's included</Link>
+              <Link to={c.linkTo} className="service-link">{c.linkText}</Link>
             </div>
           ))}
         </div>

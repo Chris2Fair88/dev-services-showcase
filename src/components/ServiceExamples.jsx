@@ -2,11 +2,12 @@ import BrowserFrame from './BrowserFrame'
 import BasicDemo from './demos/BasicDemo'
 import StandardDemo from './demos/StandardDemo'
 import PremiumDemo from './demos/PremiumDemo'
+import { getOffer } from '../data/offers'
 
 const examples = [
   {
     id: 'example-basic',
-    tier: 'Basic, $125',
+    tier: `Basic, ${getOffer('one-page-website').listPrice}`,
     tierClass: 'tier-basic',
     title: 'Sunrise Bakery',
     desc: 'A focused single-page React site for a local bakery (hero, menu display, and contact info). Responsive, clean, and ready to launch.',
@@ -15,7 +16,7 @@ const examples = [
   },
   {
     id: 'example-standard',
-    tier: 'Standard, $300',
+    tier: `Standard, ${getOffer('business-website').listPrice}`,
     tierClass: 'tier-standard',
     title: 'Apex Fitness Studio',
     desc: 'A full multi-section React website for a gym (navigation, hero, class showcase, stats, member testimonials). Polished design with reusable components throughout.',
@@ -24,7 +25,7 @@ const examples = [
   },
   {
     id: 'example-premium',
-    tier: 'Premium, $700',
+    tier: `Premium, ${getOffer('custom-web-app').listPrice}`,
     tierClass: 'tier-premium',
     title: 'FlowTrack Dashboard',
     desc: 'A full stack project management application (React frontend, Node.js/Express API, MongoDB data layer). Sidebar navigation, live stats cards, project tracking table, and user accounts.',
