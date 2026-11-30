@@ -13,17 +13,17 @@ export const routes = [
     path: '',
     routerPath: '/',
     title: 'Web Developer in Jacksonville, FL | Chris Fairbanks',
-    description: "Websites, web apps and chatbots for small businesses in Jacksonville, FL, and for clients anywhere. Clear plans and fixed prices.",
+    description: "Websites, web apps and chatbots for small businesses in Jacksonville, FL, and for clients anywhere. Clear plans and clear prices.",
     ogTitle: 'Web Developer in Jacksonville, FL | Chris Fairbanks',
-    ogDescription: "Websites, web apps and chatbots for small businesses in Jacksonville, FL, and for clients anywhere. Clear plans and fixed prices.",
+    ogDescription: "Websites, web apps and chatbots for small businesses in Jacksonville, FL, and for clients anywhere. Clear plans and clear prices.",
   },
   {
     path: 'services/',
     routerPath: '/services/',
     title: 'Website Packages and Prices | Chris Fairbanks',
-    description: `Fixed-price packages for websites, web apps and chatbots, from $${lowestListPriceNumber(['web', 'chatbot'])}. See what's included and how it works.`,
+    description: `Packages with clear prices for websites, web apps and chatbots, from $${lowestListPriceNumber(['web', 'chatbot'])}. See what's included and how it works.`,
     ogTitle: 'Website Packages and Prices | Chris Fairbanks',
-    ogDescription: `Fixed-price packages for websites, web apps and chatbots, from $${lowestListPriceNumber(['web', 'chatbot'])}. See what's included and how it works.`,
+    ogDescription: `Packages with clear prices for websites, web apps and chatbots, from $${lowestListPriceNumber(['web', 'chatbot'])}. See what's included and how it works.`,
   },
   {
     path: 'recruiters/',
@@ -45,9 +45,9 @@ export const routes = [
     path: 'ai/',
     routerPath: '/ai/',
     title: 'AI Chatbots and Integrations for Small Business | Chris Fairbanks',
-    description: 'AI chatbots and custom AI integrations for small businesses, with fixed chatbot prices and scoped integrations. See a working demo.',
+    description: 'AI chatbots and custom AI integrations for small businesses, with clear chatbot prices and scoped integrations. See a working demo.',
     ogTitle: 'AI Chatbots and Integrations for Small Business | Chris Fairbanks',
-    ogDescription: 'AI chatbots and custom AI integrations for small businesses, with fixed chatbot prices and scoped integrations. See a working demo.',
+    ogDescription: 'AI chatbots and custom AI integrations for small businesses, with clear chatbot prices and scoped integrations. See a working demo.',
   },
 ]
 

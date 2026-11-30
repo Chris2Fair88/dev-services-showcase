@@ -7,7 +7,7 @@ export default function ServicesBridge() {
     <section className="services-bridge">
       <div className="container">
         <p>
-          I also build websites and AI chatbots for small businesses. Fixed packages from ${lowest}.{' '}
+          I also build websites and AI chatbots for small businesses. Packages from ${lowest}.{' '}
           <Link to="/services/" className="service-link">See services →</Link>
         </p>
       </div>
