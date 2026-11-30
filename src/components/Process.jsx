@@ -17,7 +17,8 @@ export default function Process() {
           <span className="section-label">How It Works</span>
           <h2 className="section-title">A clear process from start to launch</h2>
           <p className="section-sub">
-            Every project follows the same structured flow. No surprises, no scope creep.
+            Every project follows the same structured flow. No surprises, no scope creep. For custom
+            projects, this flow starts after the scoping session.
           </p>
         </div>
         <div className="process-grid">
