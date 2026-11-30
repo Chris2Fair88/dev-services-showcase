@@ -182,6 +182,9 @@ export const FOUNDING_BANNER_TEXT =
   `Founding client rates: the first ${FOUNDING_SLOTS} clients per service get the lower rate shown, ` +
   'in exchange for a testimonial and a short case study.'
 
+export const AI_FEES_NOTE =
+  'Chatbot platform and AI usage fees are paid by you directly to the provider, so you own the account.'
+
 export function lowestListPriceNumber(category) {
   const nums = offers
     .filter(o => (Array.isArray(category) ? category.includes(o.category) : o.category === category))

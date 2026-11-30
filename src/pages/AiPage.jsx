@@ -1,6 +1,6 @@
 import { useRouteHead } from '../lib/useRouteHead.js'
 import { routes } from '../lib/routeMeta.js'
-import { getOffer, foundingLine, FOUNDING_BANNER_TEXT } from '../data/offers'
+import { getOffer, foundingLine, FOUNDING_BANNER_TEXT, AI_FEES_NOTE } from '../data/offers'
 
 const CHATBOT_DEMO_URL = 'https://chris2fair88.github.io/dev-services-showcase/chatbot-demo.html'
 const TEMPO_LOGIN_URL = 'https://chris2fair88.github.io/tempo/#/login'
@@ -85,9 +85,7 @@ export default function AiPage() {
               </div>
             ))}
           </div>
-          <p className="section-note ai-fees-note">
-            Chatbot platform and AI usage fees are paid by you directly to the provider, so you own the account.
-          </p>
+          <p className="section-note ai-fees-note">{AI_FEES_NOTE}</p>
           <div className="ai-services-proof-links">
             <a href={CHATBOT_DEMO_URL} target="_blank" rel="noreferrer" className="service-link">
               Try the demo

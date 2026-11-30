@@ -1,4 +1,4 @@
-import { getOffer, foundingLine, FOUNDING_BANNER_TEXT } from '../data/offers'
+import { getOffer, foundingLine, FOUNDING_BANNER_TEXT, AI_FEES_NOTE } from '../data/offers'
 
 const CHATBOT_DEMO_URL = 'https://chris2fair88.github.io/dev-services-showcase/chatbot-demo.html'
 const TEMPO_URL = 'https://chris2fair88.github.io/tempo/'
@@ -59,6 +59,7 @@ export default function AIServices() {
             </div>
           ))}
         </div>
+        <p className="section-note ai-fees-note">{AI_FEES_NOTE}</p>
         <div className="ai-services-proof">
           <p className="section-note">
             See it live: a working chatbot demo and a real MCP integration example.
