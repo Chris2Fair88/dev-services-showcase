@@ -27,6 +27,7 @@ const tiers = [
     offer: getOffer('custom-web-app'),
     desc: 'A web application for storing and managing your business data, with the logic and API integrations your process needs.',
     stack: 'Built with React, Node.js, Express, and MongoDB.',
+    scopingNote: 'Starts with a free intro call, then a $150 scoping session, credited to your project if you hire me within 30 days, that ends with a written scope and a fixed quote.',
     link: 'example-premium',
   },
 ]
@@ -58,6 +59,9 @@ export default function Services() {
                 {t.desc}
                 <span className="service-stack">{t.stack}</span>
               </p>
+              {t.scopingNote && (
+                <p className="service-scoping-note">{t.scopingNote}</p>
+              )}
               <ul className="service-features">
                 {t.offer.features.map(f => <li key={f}>{f}</li>)}
               </ul>
