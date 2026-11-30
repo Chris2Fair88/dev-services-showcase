@@ -40,7 +40,7 @@ const cards = [
   {
     name: 'Custom AI Integration',
     price: getOffer('custom-ai-integration').listPrice,
-    desc: 'An AI assistant connected to your own data or tools, scoped after a short call.',
+    desc: 'An AI assistant connected to your own data or tools, scoped in a short scoping session.',
     linkText: 'See AI services',
     linkTo: '/ai/',
   },
