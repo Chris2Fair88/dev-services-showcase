@@ -11,7 +11,7 @@
     "build": "npm run build:client && npm run build:ssr && npm run prerender",
     "preview": "vite preview",
     "og:render": "node tools/og/render.mjs",
-    "test:chatbot": "node --test tests/chatbot-matcher.test.mjs",
+    "test:chatbot": "node --test tests/chatbot-matcher.test.mjs tests/pricing-sync.test.mjs",
     "seo-check": "node scripts/seo-check.mjs",
     "predeploy": "npm run build",
     "deploy": "gh-pages -d dist"
