@@ -1,4 +1,5 @@
 import { Link } from 'react-router-dom'
+import { getOffer } from '../data/offers'
 
 const cards = [
   {
@@ -38,7 +39,7 @@ const cards = [
   },
   {
     name: 'Custom AI Integration',
-    price: 'from $1,500',
+    price: getOffer('custom-ai-integration').listPrice,
     desc: 'An AI assistant connected to your own data or tools, scoped after a short call.',
     linkText: 'See AI services',
     linkTo: '/ai/',

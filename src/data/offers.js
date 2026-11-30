@@ -154,8 +154,11 @@ export const offers = [
     priceStyle: 'from',
     features: [
       'An AI assistant connected to your own data or tools, such as a schedule, a customer list or an ' +
-      'inventory sheet. I start with a $150 paid discovery call, credited to your project, so we agree on ' +
-      'scope before any build. Larger projects are quoted after the call.',
+      'inventory sheet. I start with a short free intro call to see if there is a fit. For custom ' +
+      'integrations, the next step is a $150 scoping session, credited to your project if you hire me ' +
+      'within 30 days, that ends with a written scope and a fixed quote you keep. Larger projects are ' +
+      'quoted after the session. If I find the project cannot be done safely or reasonably, I refund the ' +
+      'session fee.',
     ],
   },
 ]
