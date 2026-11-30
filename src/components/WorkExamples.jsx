@@ -28,7 +28,7 @@ const examples = [
     caption: 'A music-school scheduling dashboard, shown with sample data.',
     url: 'chris2fair88.github.io/tempo',
     img: tempoImg,
-    alt: 'Screenshot of the Tempo music-lesson scheduling site home page, with Login and Register buttons.',
+    alt: 'Screenshot of the Tempo admin dashboard showing Overview, Quick Actions and Teachers cards, with a list of music teachers and their instruments.',
   },
   {
     id: 'chatbot-demo',

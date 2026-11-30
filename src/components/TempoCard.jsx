@@ -1,6 +1,6 @@
 import TempoTranscript from './TempoTranscript'
 
-const TEMPO_URL = 'https://chris2fair88.github.io/tempo/'
+const TEMPO_URL = 'https://chris2fair88.github.io/tempo/#/login'
 const TEMPO_REPO_URL = 'https://github.com/Chris2Fair88/tempo'
 const CHATBOT_DEMO_URL = 'https://chris2fair88.github.io/dev-services-showcase/chatbot-demo.html'
 
