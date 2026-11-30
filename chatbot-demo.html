@@ -268,9 +268,9 @@
 <body>
 
 <div class="page">
-  <span class="badge">GIG GALLERY DEMO</span>
+  <span class="badge">SERVICE GALLERY DEMO</span>
   <h1>AI Chatbot / FAQ Bot: Live Demo</h1>
-  <p>Click the chat bubble in the bottom-right corner to try it. This is a scripted demo running on a small set of preset FAQ topics about Chris Fairbanks' dev services, the same style of bot built for buyers on the AI Chatbot / FAQ Bot gig. Try the quick-reply buttons, or type your own question about pricing, turnaround time, or the tech stack.</p>
+  <p>Click the chat bubble in the bottom-right corner to try it. This is a scripted demo running on a small set of preset FAQ topics about Chris Fairbanks' dev services, the same style of bot built for buyers on the AI chatbot service. Try the quick-reply buttons, or type your own question about pricing, turnaround time, or the tech stack.</p>
 </div>
 
 <button type="button" class="launcher" id="launcher" aria-label="Open chat" aria-expanded="false" aria-controls="chatWindow">
@@ -293,7 +293,7 @@
       <svg viewBox="0 0 24 24"><path d="M2.01 21L23 12 2.01 3 2 10l15 2-15 2z"/></svg>
     </button>
   </div>
-  <div class="demo-note">Scripted demo bot &middot; gig gallery sample</div>
+  <div class="demo-note">Scripted demo bot &middot; sample gallery</div>
 </div>
 
 <script>
@@ -304,17 +304,17 @@
       topic: 'SEO',
       noChip: true,
       keywords: ['seo', 'search engine', 'search engines', 'search visibility', 'ranking', 'rankings', 'rank on google', 'google ranking', 'show up on google', 'found on google'],
-      reply: "Yes, Chris works on SEO. What that involves depends on your site and your goals, so message him with your site address and what you want to improve, and he will tell you what fits. Search rankings can't be guaranteed, so he will be upfront about what is realistic."
+      reply: "Yes, Chris works on SEO. An SEO Audit is $349. What that involves depends on your site and your goals, so email him with your site address and what you want to improve, and he will tell you what fits. Search rankings can't be guaranteed, so he will be upfront about what is realistic."
     },
     {
       topic: 'Pricing',
       keywords: ['price', 'pricing', 'cost', 'how much', 'rate', 'rates'],
-      reply: "Websites: a Starter React Page is $125, a Modern React Website is $300, and a Full Stack Web App (React + Node + MongoDB) is $700. AI chatbots: a Simple FAQ Bot is $65, a Business FAQ + Lead Capture Bot is $200, and an AI-Powered Smart Chatbot is $425. Bigger or custom projects are quoted separately."
+      reply: "Websites: a One-Page Website is $350, a Business Website is from $750, and a Custom Web App (React + Node + MongoDB) is from $2,000. AI chatbots: a Simple FAQ Bot is $250, a Business FAQ + Lead Capture Bot is $600, and an AI-Powered Smart Chatbot is from $1,200. SEO: an SEO Audit is $349, an SEO Fix Pack is from $600, and Local SEO is $550 a month. Custom AI Integration starts from $1,500. Founding rates (lower pricing for early clients) are available on chatbots, the SEO Audit, the SEO Fix Pack, and Local SEO. Bigger or custom projects are quoted separately."
     },
     {
       topic: 'Turnaround time',
       keywords: ['turnaround', 'how long', 'delivery', 'timeline', 'time', 'fast', 'when'],
-      reply: "Delivery time depends on the package and scope, and each Fiverr gig lists its own timeline. Larger or custom projects take longer because they start with discovery."
+      reply: "Delivery time depends on the package and scope. Larger or custom projects take longer because they start with a scoping session."
     },
     {
       topic: 'Tech stack',
@@ -324,28 +324,28 @@
     {
       topic: 'AI chatbots',
       keywords: ['chatbot', 'bot', 'faq bot', 'assistant'],
-      reply: "Yes! This chat window is actually a live example of that exact gig: custom AI chatbots and FAQ bots, built and configured for your own business, from a simple scripted FAQ bot up to a full AI-powered assistant with lead capture. This demo is the simplest scripted version of that service."
+      reply: "Yes! This chat window is actually a live example of that exact service: custom AI chatbots and FAQ bots, built and configured for your own business, from a simple scripted FAQ bot up to a full AI-powered assistant with lead capture. This demo is the simplest scripted version of that service. For an AI assistant connected to your own data or tools, see Custom AI Integration, from $1,500."
     },
     {
       topic: 'Custom projects',
       chipLabel: 'Other projects',
       keywords: ['migrate', 'migration', 'wix', 'squarespace', 'wordpress', 'online store', 'ecommerce', 'hosting', 'logo', 'automation', 'ai agent'],
-      reply: "Projects beyond the standard packages are scoped and quoted individually. Message Chris with what you need and he will tell you whether it is a fit."
+      reply: "Projects beyond the standard packages are scoped and quoted individually. Email Chris with what you need and he will tell you whether it is a fit."
     },
     {
       topic: 'Maintenance',
       keywords: ['maintenance', 'support', 'ongoing', 'updates', 'after launch'],
-      reply: "After launch, ongoing support such as updates, backups and monitoring can be arranged separately. Message Chris for details."
+      reply: "After launch, ongoing support such as updates, backups and monitoring can be arranged separately. Email Chris for details."
     },
     {
       topic: 'Getting started',
       keywords: ['start', 'started', 'starting', 'get started', 'begin', 'hire', 'hiring', 'order', 'ordering', 'contact'],
-      reply: "Easiest way to start is to message with a short description of what you need and your budget in mind. That's usually enough to confirm scope and the right package before anything begins."
+      reply: "Easiest way to start is to email with a short description of what you need and your budget in mind. That's usually enough to confirm scope and the right package before anything begins."
     }
   ];
 
-  var FALLBACK = "I don't have a scripted answer for that one, this is just a small demo bot for the gig gallery. On a real order, unmatched questions like this get handed off to Chris personally instead of guessing.";
-  var GREETING = "Hi! I'm a demo FAQ bot showing what the AI Chatbot / FAQ Bot gig can build. Try one of these, or type your own question:";
+  var FALLBACK = "I don't have a scripted answer for that one, this is just a small demo bot for the service gallery. On a real order, unmatched questions like this get handed off to Chris personally instead of guessing.";
+  var GREETING = "Hi! I'm a demo FAQ bot showing what the AI chatbot service can build. Try one of these, or type your own question:";
 
   var launcher = document.getElementById('launcher');
   var chatWindow = document.getElementById('chatWindow');
