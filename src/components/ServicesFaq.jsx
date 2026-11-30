@@ -15,8 +15,7 @@ const faqs = [
     q: 'How do I get started?',
     a: (
       <>
-        <a href="mailto:Chris2Fair88@gmail.com">Email me</a>, or start an order on{' '}
-        <a href="https://www.fiverr.com/s/99Vz5qe" target="_blank" rel="noreferrer">Fiverr</a>.
+        <a href="mailto:Chris2Fair88@gmail.com">Email me</a> to get started.
       </>
     ),
   },

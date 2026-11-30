@@ -15,16 +15,8 @@ export default function ContactCTA() {
           <HiringCard />
           <div className="cta-path">
             <h3>Have a project</h3>
-            <p>Freelance work, start with a Fiverr order or a direct message.</p>
+            <p>Freelance work, start with a direct message.</p>
             <div className="cta-buttons">
-              <a
-                href="https://www.fiverr.com/s/99Vz5qe"
-                target="_blank"
-                rel="noreferrer"
-                className="cta-btn cta-fiverr"
-              >
-                Order on Fiverr
-              </a>
               <a href="mailto:Chris2Fair88@gmail.com" className="cta-btn cta-email">
                 Email Me
               </a>

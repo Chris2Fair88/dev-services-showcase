@@ -9,8 +9,6 @@
   --primary: #3B82F6;
   --primary-dark: #1D4ED8;
   --primary-darker: #1E3A8A;
-  --fiverr-green: #065F46;
-  --fiverr-green-dark: #04442F;
   --dark: #0F172A;
   --dark-2: #1E293B;
   --mid: #334155;
@@ -1032,8 +1030,6 @@ button { cursor: pointer; border: none; font-family: inherit; }
   font-size: 0.95rem;
   transition: all 0.2s;
 }
-.cta-fiverr { background: var(--fiverr-green); color: white; }
-.cta-fiverr:hover { background: var(--fiverr-green-dark); transform: translateY(-2px); }
 .cta-linkedin { background: #0A66C2; color: white; }
 .cta-linkedin:hover { background: #004182; transform: translateY(-2px); }
 .cta-github { background: #24292F; color: white; }
