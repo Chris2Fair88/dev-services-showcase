@@ -19,6 +19,10 @@ const faqs = [
       </>
     ),
   },
+  {
+    q: 'Do you charge for a first call?',
+    a: 'No. The first call is free. For custom projects (a Custom Web App or a Custom AI Integration), the next step is a $150 scoping session, credited to your project if you hire me within 30 days. It ends with a written scope and a fixed quote that you keep. Packages with a fixed scope and price (websites, chatbots, SEO audits, the SEO Fix Pack and Local SEO) do not need one. If I find the project cannot be done safely or reasonably, I refund the session fee.',
+  },
 ]
 
 export default function ServicesFaq() {
