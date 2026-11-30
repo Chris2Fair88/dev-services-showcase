@@ -50,6 +50,9 @@ export default function AIServices() {
               )}
               <div className="service-name">{t.offer.name}</div>
               <p className="service-desc">{t.desc}</p>
+              {t.offer.priceNote && (
+                <p className="service-scoping-note">{t.offer.priceNote}</p>
+              )}
               <ul className="service-features">
                 {t.offer.features.map(f => <li key={f}>{f}</li>)}
               </ul>

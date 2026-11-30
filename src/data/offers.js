@@ -33,6 +33,7 @@ export const offers = [
     foundingPrice: null,
     foundingActive: false,
     priceStyle: 'from',
+    priceNote: 'Final price depends on the number of pages and features, and is confirmed in a fixed quote before work starts.',
     features: [
       'Several sections (about, services, contact)',
       'Looks good on phones and computers',
@@ -95,6 +96,7 @@ export const offers = [
     foundingPrice: 'from $750',
     foundingActive: true,
     priceStyle: 'from',
+    priceNote: 'Final price depends on the size of the knowledge base and the tools it connects to, and is confirmed in a fixed quote before work starts.',
     features: [
       'AI-generated responses',
       'Unlimited FAQ knowledge base',

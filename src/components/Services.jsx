@@ -62,6 +62,9 @@ export default function Services() {
               {t.scopingNote && (
                 <p className="service-scoping-note">{t.scopingNote}</p>
               )}
+              {t.offer.priceNote && (
+                <p className="service-scoping-note">{t.offer.priceNote}</p>
+              )}
               <ul className="service-features">
                 {t.offer.features.map(f => <li key={f}>{f}</li>)}
               </ul>
