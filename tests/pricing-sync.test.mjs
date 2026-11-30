@@ -26,16 +26,25 @@ function listPrice(id) {
   return offer.listPrice;
 }
 
+// The demo writes a recurring price in natural language ("$550 a month")
+// rather than offers.js's "$550/month", so compare only the dollar amount
+// for prices with a "/period" suffix.
+function priceAmount(id) {
+  return listPrice(id).split('/')[0];
+}
+
 test('chatbot demo Pricing reply matches src/data/offers.js', () => {
   const expectedPrices = [
-    ['one-page-website', listPrice('one-page-website')],
-    ['business-website', listPrice('business-website')],
-    ['custom-web-app', listPrice('custom-web-app')],
-    ['simple-faq-bot', listPrice('simple-faq-bot')],
-    ['faq-bot-leads', listPrice('faq-bot-leads')],
-    ['ai-smart-chatbot', listPrice('ai-smart-chatbot')],
-    ['seo-audit', listPrice('seo-audit')],
-    ['custom-ai-integration', listPrice('custom-ai-integration')],
+    ['one-page-website', priceAmount('one-page-website')],
+    ['business-website', priceAmount('business-website')],
+    ['custom-web-app', priceAmount('custom-web-app')],
+    ['simple-faq-bot', priceAmount('simple-faq-bot')],
+    ['faq-bot-leads', priceAmount('faq-bot-leads')],
+    ['ai-smart-chatbot', priceAmount('ai-smart-chatbot')],
+    ['seo-audit', priceAmount('seo-audit')],
+    ['seo-fix-pack', priceAmount('seo-fix-pack')],
+    ['local-seo', priceAmount('local-seo')],
+    ['custom-ai-integration', priceAmount('custom-ai-integration')],
   ];
   for (const [id, price] of expectedPrices) {
     assert.ok(
