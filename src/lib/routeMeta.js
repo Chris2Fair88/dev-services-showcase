@@ -1,4 +1,5 @@
 import { SITE_URL } from './site.js'
+import { lowestListPriceNumber } from '../data/offers.js'
 
 // Single source of per-page head data, used by scripts/prerender.mjs (to
 // build each static page's head) and by the client (to keep the head
@@ -20,9 +21,9 @@ export const routes = [
     path: 'services/',
     routerPath: '/services/',
     title: 'Website Packages and Prices | Chris Fairbanks',
-    description: "Fixed-price packages for websites, web apps and chatbots, from $125. See what's included and how it works.",
+    description: `Fixed-price packages for websites, web apps and chatbots, from $${lowestListPriceNumber(['web', 'chatbot'])}. See what's included and how it works.`,
     ogTitle: 'Website Packages and Prices | Chris Fairbanks',
-    ogDescription: "Fixed-price packages for websites, web apps and chatbots, from $125. See what's included and how it works.",
+    ogDescription: `Fixed-price packages for websites, web apps and chatbots, from $${lowestListPriceNumber(['web', 'chatbot'])}. See what's included and how it works.`,
   },
   {
     path: 'recruiters/',
@@ -31,6 +32,22 @@ export const routes = [
     description: 'Full-stack developer open to full-time roles and freelance projects. Projects, skills and a working MCP integration.',
     ogTitle: 'For Recruiters | Chris Fairbanks, Full Stack Developer',
     ogDescription: 'Full-stack developer open to full-time roles and freelance projects. Projects, skills and a working MCP integration.',
+  },
+  {
+    path: 'seo/',
+    routerPath: '/seo/',
+    title: 'Local SEO Services in Jacksonville, FL | Chris Fairbanks',
+    description: 'SEO audits, fixes and monthly local SEO for small businesses in Jacksonville, FL and beyond. Clear deliverables, no ranking promises.',
+    ogTitle: 'Local SEO Services in Jacksonville, FL | Chris Fairbanks',
+    ogDescription: 'SEO audits, fixes and monthly local SEO for small businesses in Jacksonville, FL and beyond. Clear deliverables, no ranking promises.',
+  },
+  {
+    path: 'ai/',
+    routerPath: '/ai/',
+    title: 'AI Chatbots and Integrations for Small Business | Chris Fairbanks',
+    description: 'AI chatbots and custom AI integrations for small businesses, with fixed chatbot prices and scoped integrations. See a working demo.',
+    ogTitle: 'AI Chatbots and Integrations for Small Business | Chris Fairbanks',
+    ogDescription: 'AI chatbots and custom AI integrations for small businesses, with fixed chatbot prices and scoped integrations. See a working demo.',
   },
 ]
 

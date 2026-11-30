@@ -3,6 +3,7 @@ import { useLocation } from 'react-router-dom'
 import Services from '../components/Services'
 import ServiceExamples from '../components/ServiceExamples'
 import AIServices from '../components/AIServices'
+import SeoAiStrip from '../components/SeoAiStrip'
 import Process from '../components/Process'
 import ServicesFaq from '../components/ServicesFaq'
 import ServicesCTA from '../components/ServicesCTA'
@@ -28,6 +29,7 @@ export default function ServicesPage() {
       <Services />
       <ServiceExamples />
       <AIServices />
+      <SeoAiStrip />
       <Process />
       <ServicesFaq />
       <ServicesCTA />
