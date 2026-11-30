@@ -27,7 +27,7 @@ const tiers = [
     offer: getOffer('custom-web-app'),
     desc: 'A web application for storing and managing your business data, with the logic and API integrations your process needs.',
     stack: 'Built with React, Node.js, Express, and MongoDB.',
-    scopingNote: 'Starts with a free intro call, then a $150 scoping session, credited to your project if you hire me within 30 days, that ends with a written scope and a fixed quote.',
+    scopingNote: 'Starts with a free intro call, then a $150 scoping session, credited to your project if you hire me within 30 days, that ends with a written scope and a fixed quote. If I find the project cannot be done safely or reasonably, I refund the session fee.',
     link: 'example-premium',
   },
 ]
