@@ -326,14 +326,15 @@ button { cursor: pointer; border: none; font-family: inherit; }
 .badge-standard { background: #F0FDF4; color: #15803D; }
 .badge-premium { background: #FAF5FF; color: #7C3AED; }
 .service-price {
-  font-size: 2.6rem;
+  font-size: 1.6rem;
   font-weight: 800;
   color: var(--dark);
   line-height: 1;
   margin-bottom: 6px;
+  white-space: nowrap;
   overflow-wrap: break-word;
 }
-.service-price span { font-size: 1rem; color: var(--text-light); font-weight: 500; }
+.service-price span { font-size: 1rem; color: var(--text-light); font-weight: 500; white-space: nowrap; }
 .founding-rate { font-size: 0.82rem; font-weight: 600; color: var(--primary-dark); margin-bottom: 14px; overflow-wrap: break-word; }
 .ai-fees-note { margin-top: 32px; text-align: center; }
 .services-grid--single { grid-template-columns: minmax(0, 1fr); max-width: 480px; margin: 0 auto; }
