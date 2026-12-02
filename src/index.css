@@ -336,7 +336,7 @@ button { cursor: pointer; border: none; font-family: inherit; }
 .service-price span { font-size: 1rem; color: var(--text-light); font-weight: 500; }
 .founding-rate { font-size: 0.82rem; font-weight: 600; color: var(--primary-dark); margin-bottom: 14px; overflow-wrap: break-word; }
 .ai-fees-note { margin-top: 32px; text-align: center; }
-.services-grid--single { max-width: 480px; margin: 0 auto; }
+.services-grid--single { grid-template-columns: minmax(0, 1fr); max-width: 480px; margin: 0 auto; }
 .service-name { font-size: 1.05rem; font-weight: 700; color: var(--dark); margin-bottom: 8px; }
 .service-desc { font-size: 0.88rem; color: var(--text-light); margin-bottom: 24px; line-height: 1.65; }
 .service-stack { display: block; margin-top: 8px; font-weight: 600; color: var(--mid); }
