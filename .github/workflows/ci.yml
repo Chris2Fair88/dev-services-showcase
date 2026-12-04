@@ -31,3 +31,6 @@ jobs:
 
       - name: SEO check
         run: npm run seo-check
+
+      - name: Layout check
+        run: npm run layout-check
