@@ -65,6 +65,7 @@ const cases = [
   ['show up on google', 'SEO'],
   ['get found on google', 'SEO'],
   ['how much does SEO cost', 'SEO'],
+  ['what do you charge for local seo', 'SEO'],
 
   // --- Pricing ---
   ['price', 'Pricing'],
@@ -99,6 +100,7 @@ const cases = [
   ['do you build bots', 'AI chatbots'],
   ['faq bot', 'AI chatbots'],
   ['can I get an assistant', 'AI chatbots'],
+  ['tell me about ai integration', 'AI chatbots'],
 
   // --- Custom projects ---
   ['can you migrate my squarespace site', 'Custom projects'],
@@ -169,6 +171,11 @@ test('chatbot matching battery', async (t) => {
   }
 });
 
+test('"what do you charge for local seo" returns a reply containing "$550 a month"', () => {
+  const actual = matchFAQ('what do you charge for local seo');
+  assert.ok(actual.includes('$550 a month'), `SEO reply is missing "$550 a month". Reply: ${actual}`);
+});
+
 test('battery covers all required categories', () => {
-  assert.equal(cases.length, 82, 'case count changed; update this assertion deliberately if that was intended');
+  assert.equal(cases.length, 84, 'case count changed; update this assertion deliberately if that was intended');
 });
