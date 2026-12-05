@@ -335,7 +335,6 @@ button { cursor: pointer; border: none; font-family: inherit; }
   overflow-wrap: break-word;
 }
 .service-price span { font-size: 1rem; color: var(--text-light); font-weight: 500; white-space: nowrap; }
-.founding-rate { font-size: 0.82rem; font-weight: 600; color: var(--primary-dark); margin-bottom: 14px; overflow-wrap: break-word; }
 .ai-fees-note { margin-top: 32px; text-align: center; }
 .services-grid--single { grid-template-columns: minmax(0, 1fr); max-width: 480px; margin: 0 auto; }
 .service-name { font-size: 1.05rem; font-weight: 700; color: var(--dark); margin-bottom: 8px; }
@@ -364,18 +363,6 @@ button { cursor: pointer; border: none; font-family: inherit; }
   transition: gap 0.2s;
 }
 .service-link:hover { gap: 10px; }
-
-.founding-banner {
-  background: #FFFBEB;
-  border: 1px solid #FDE68A;
-  color: #92400E;
-  border-radius: var(--radius);
-  padding: 14px 20px;
-  font-size: 0.88rem;
-  font-weight: 600;
-  margin-bottom: 32px;
-  text-align: center;
-}
 
 /* ===== AI SERVICES ===== */
 .ai-services { padding: 100px 0; background: white; }

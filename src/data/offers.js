@@ -4,10 +4,6 @@
 //
 // priceStyle: 'fixed' (a single flat number), 'from' (a starting price),
 // or 'monthly' (a recurring price).
-// foundingActive: set to false to turn off a single offer's founding rate
-// without touching its foundingPrice value.
-
-export const FOUNDING_SLOTS = 5
 
 export const offers = [
   {
@@ -15,8 +11,6 @@ export const offers = [
     name: 'One-Page Website',
     category: 'web',
     listPrice: '$350',
-    foundingPrice: null,
-    foundingActive: false,
     priceStyle: 'fixed',
     features: [
       'One focused page about your business',
@@ -30,8 +24,6 @@ export const offers = [
     name: 'Business Website',
     category: 'web',
     listPrice: 'from $750',
-    foundingPrice: null,
-    foundingActive: false,
     priceStyle: 'from',
     priceNote: 'Final price depends on the number of pages and features, and is confirmed in a fixed quote before work starts.',
     features: [
@@ -48,8 +40,6 @@ export const offers = [
     name: 'Custom Web App',
     category: 'web',
     listPrice: 'from $2,000',
-    foundingPrice: null,
-    foundingActive: false,
     priceStyle: 'from',
     features: [
       'A website plus a place to store and manage your business information',
@@ -63,8 +53,6 @@ export const offers = [
     name: 'Simple FAQ Bot',
     category: 'chatbot',
     listPrice: '$250',
-    foundingPrice: '$150',
-    foundingActive: true,
     priceStyle: 'fixed',
     features: [
       'Up to 10 FAQ Q&A pairs',
@@ -78,8 +66,6 @@ export const offers = [
     name: 'Business FAQ + Lead Capture Bot',
     category: 'chatbot',
     listPrice: '$600',
-    foundingPrice: '$350',
-    foundingActive: true,
     priceStyle: 'fixed',
     features: [
       'Up to 25 FAQ pairs',
@@ -93,8 +79,6 @@ export const offers = [
     name: 'AI-Powered Smart Chatbot',
     category: 'chatbot',
     listPrice: 'from $1,200',
-    foundingPrice: 'from $750',
-    foundingActive: true,
     priceStyle: 'from',
     priceNote: 'Final price depends on the size of the knowledge base and the tools it connects to, and is confirmed in a fixed quote before work starts.',
     features: [
@@ -110,8 +94,6 @@ export const offers = [
     name: 'SEO Audit',
     category: 'seo',
     listPrice: '$349',
-    foundingPrice: '$199',
-    foundingActive: true,
     priceStyle: 'fixed',
     features: [
       'A review of up to 10 pages covering titles, descriptions, headings, content and local signals. ' +
@@ -123,8 +105,6 @@ export const offers = [
     name: 'SEO Fix Pack',
     category: 'seo',
     listPrice: 'from $600',
-    foundingPrice: 'from $350',
-    foundingActive: true,
     priceStyle: 'from',
     features: [
       "I apply the audit's top fixes to up to 5 pages: titles and descriptions, headings, internal links, " +
@@ -137,8 +117,6 @@ export const offers = [
     name: 'Local SEO',
     category: 'seo',
     listPrice: '$550/month',
-    foundingPrice: '$350/month',
-    foundingActive: true,
     priceStyle: 'monthly',
     features: [
       'Google Business Profile updates, review-request setup and reply templates, local listing clean-up, ' +
@@ -151,8 +129,6 @@ export const offers = [
     name: 'Custom AI Integration',
     category: 'ai',
     listPrice: 'from $1,500',
-    foundingPrice: null,
-    foundingActive: false,
     priceStyle: 'from',
     features: [
       'An AI assistant connected to your own data or tools, such as a schedule, a customer list or an ' +
@@ -172,15 +148,6 @@ export function getOffer(id) {
   }
   return offer
 }
-
-export function foundingLine(offer) {
-  if (!offer.foundingActive || !offer.foundingPrice) return null
-  return `Founding rate: ${offer.foundingPrice}`
-}
-
-export const FOUNDING_BANNER_TEXT =
-  `Founding client rates: the first ${FOUNDING_SLOTS} clients per service get the lower rate shown, ` +
-  'in exchange for a testimonial and a short case study.'
 
 export const AI_FEES_NOTE =
   'Chatbot platform and AI usage fees are paid by you directly to the provider, so you own the account.'

@@ -1,6 +1,6 @@
 import { useRouteHead } from '../lib/useRouteHead.js'
 import { routes } from '../lib/routeMeta.js'
-import { getOffer, foundingLine, FOUNDING_BANNER_TEXT, AI_FEES_NOTE } from '../data/offers'
+import { getOffer, AI_FEES_NOTE } from '../data/offers'
 
 const CHATBOT_DEMO_URL = 'https://chris2fair88.github.io/dev-services-showcase/chatbot-demo.html'
 const TEMPO_LOGIN_URL = 'https://chris2fair88.github.io/tempo/#/login'
@@ -63,7 +63,6 @@ export default function AiPage() {
           <div className="services-header">
             <h2 className="section-title">Chatbots</h2>
           </div>
-          <p className="founding-banner">{FOUNDING_BANNER_TEXT}</p>
           <div className="services-grid">
             {chatbotTiers.map(t => (
               <div key={t.badge} className={`service-card${t.featured ? ' featured' : ''}`}>
@@ -71,9 +70,6 @@ export default function AiPage() {
                 <div className="service-price">
                   {t.offer.listPrice} <span>/ project</span>
                 </div>
-                {foundingLine(t.offer) && (
-                  <div className="founding-rate">{foundingLine(t.offer)}</div>
-                )}
                 <div className="service-name">{t.offer.name}</div>
                 <p className="service-desc">{t.desc}</p>
                 {t.offer.priceNote && (

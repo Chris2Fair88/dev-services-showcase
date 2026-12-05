@@ -1,6 +1,6 @@
 import { useRouteHead } from '../lib/useRouteHead.js'
 import { routes } from '../lib/routeMeta.js'
-import { getOffer, foundingLine, FOUNDING_BANNER_TEXT } from '../data/offers'
+import { getOffer } from '../data/offers'
 
 const steps = [
   { title: 'Audit', desc: 'I review your site and tell you what matters most.' },
@@ -61,16 +61,12 @@ export default function SeoPage() {
           <div className="services-header">
             <h2 className="section-title">Pricing</h2>
           </div>
-          <p className="founding-banner">{FOUNDING_BANNER_TEXT}</p>
           <div className="services-grid">
             {offerIds.map(id => {
               const offer = getOffer(id)
               return (
                 <div key={id} className="service-card">
                   <div className="service-price">{offer.listPrice}</div>
-                  {foundingLine(offer) && (
-                    <div className="founding-rate">{foundingLine(offer)}</div>
-                  )}
                   <div className="service-name">{offer.name}</div>
                   <p className="service-desc">{offer.features[0]}</p>
                 </div>
